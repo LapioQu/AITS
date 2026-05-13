@@ -1,0 +1,10 @@
+var/logs/
+var/pids/
+storage/runtime/
+
+data/*.db
+data/*.db-wal
+data/*.db-shm
+id_ed25519*
+*.pem
+

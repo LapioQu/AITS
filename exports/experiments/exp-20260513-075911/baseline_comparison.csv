@@ -1,0 +1,5 @@
+policy_type,average_reward,learning_gain,error_reduction
+q_learning,0.733,0.4867,0.4025
+random,0.6752,0.421,0.3379
+rule_based,0.7184,0.4667,0.3872
+fixed,0.6126,0.2867,0.2232

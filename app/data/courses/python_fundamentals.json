@@ -1,0 +1,288 @@
+{
+  "category": {
+    "name": "Adaptive ITS Courses",
+    "idnumber": "adaptive-its-courses",
+    "description": "<p>Operational courses delivered through Moodle with an adaptive ITS layer for strategy selection, learner-state tracking and teacher analytics.</p>"
+  },
+  "course": {
+    "fullname": "Python Programming Fundamentals",
+    "shortname": "PYF-101",
+    "idnumber": "python-programming-fundamentals",
+    "summary": "<p>This course teaches the foundations of Python programming through structured theory, worked examples, guided practice and extension material. The adaptive layer can change which learning variant is emphasized for each learner while Moodle remains responsible for delivery, navigation, completion and assessment.</p>"
+  },
+  "policy": {
+    "enabled": true,
+    "mode": "q_learning",
+    "epsilon": 0.12,
+    "alpha": 0.18,
+    "gamma": 0.9
+  },
+  "sections": [
+    {
+      "name": "Section 1. Python Basics",
+      "topiccode": "python-basics",
+      "summary": "<p>This section introduces syntax, variables, data types and console input-output. Students should leave the section able to read, explain and write short Python snippets using strings, integers, floats and boolean values.</p>",
+      "activities": [
+        {
+          "type": "page",
+          "strategy": "theory_reinforcement",
+          "difficulty": "core",
+          "estimatedminutes": 18,
+          "idnumber": "py-basics-core-theory",
+          "name": "Python Basics: Core Theory",
+          "intro": "<p>Structured theory for first contact with Python syntax and values.</p>",
+          "sourceurl": "https://docs.python.org/3/tutorial/introduction.html",
+          "content": "<h2>Why Python starts with readable syntax</h2><p>Python was designed so that code can be read almost like structured prose. A Python statement usually occupies one line, blocks are defined by indentation, and names should describe intent clearly. This matters in education because students are not only learning what a computer executes; they are learning how to express an algorithm so another person can inspect it and understand it quickly.</p><h3>Variables and assignment</h3><p>A variable stores a reference to a value. In Python, assignment uses the equals sign. When you write <code>name = 'Arsenii'</code>, Python binds the name <code>name</code> to a string object. A later statement can bind the same name to a different value, for example <code>name = 'Student'</code>. This is why variables should be named by meaning, not by a temporary value.</p><h3>Core built-in types</h3><ul><li><strong>int</strong> stores whole numbers.</li><li><strong>float</strong> stores numbers with a fractional part.</li><li><strong>str</strong> stores text.</li><li><strong>bool</strong> stores logical values <code>True</code> and <code>False</code>.</li></ul><p>Type conversion is explicit when needed. For example, <code>int('7')</code> turns a string into an integer, while <code>str(42)</code> produces text.</p><h3>Input and output</h3><p><code>print()</code> sends formatted output to the console. <code>input()</code> reads text entered by the user and always returns a string. Because of that, numeric input typically needs conversion before arithmetic is performed.</p><pre><code>name = input('Enter your name: ')\nage = int(input('Enter your age: '))\nprint(f'{name} will be {age + 1} next year.')\n</code></pre><h3>What to watch carefully</h3><p>New learners often mix up numeric and textual values. The expression <code>'2' + '3'</code> concatenates text into <code>'23'</code>, while <code>2 + 3</code> produces the number <code>5</code>. Another common issue is forgetting that indentation is part of Python syntax. Consistent indentation helps the interpreter understand blocks and helps humans understand the logic.</p><p><strong>Source for deeper reading:</strong> <a href='https://docs.python.org/3/tutorial/introduction.html'>Python Tutorial: An Informal Introduction to Python</a>.</p>"
+        },
+        {
+          "type": "page",
+          "strategy": "worked_example",
+          "difficulty": "core",
+          "estimatedminutes": 12,
+          "idnumber": "py-basics-worked-example",
+          "name": "Python Basics: Worked Example",
+          "intro": "<p>Step-by-step example that connects variables, conversion and formatted output.</p>",
+          "sourceurl": "https://docs.python.org/3/tutorial/inputoutput.html",
+          "content": "<h2>Worked example: a simple purchase calculator</h2><p>Suppose a learner needs to write a small console program that asks for the number of notebooks and the price of one notebook, then prints the total price. This is a compact task, but it already combines input, conversion, naming and arithmetic.</p><pre><code>quantity = int(input('How many notebooks? '))\nprice = float(input('Price of one notebook: '))\ntotal = quantity * price\nprint(f'Total cost: {total:.2f}')\n</code></pre><h3>Line-by-line analysis</h3><ol><li><code>quantity</code> stores the number of items as an integer. We use <code>int()</code> because counting objects is normally done with whole numbers.</li><li><code>price</code> stores a decimal number, so <code>float()</code> is more appropriate.</li><li><code>total</code> multiplies quantity by price. This variable improves readability because it gives a name to the intermediate result.</li><li>The formatted string prints the result with two decimal places, which is clearer for currency-like output.</li></ol><h3>Typical learner mistakes and fixes</h3><ul><li>If a learner forgets <code>int()</code> or <code>float()</code>, Python will treat the input as text and multiplication or addition may not behave as intended.</li><li>If a learner writes <code>print('Total cost:' + total)</code>, Python will raise a type error because text and numbers cannot be concatenated directly. The formatted string solves that cleanly.</li><li>If a learner uses vague names such as <code>a</code> and <code>b</code>, the program may work, but understanding and debugging become harder.</li></ul><p><strong>Transfer task:</strong> change the program so it also asks for a discount percentage and computes the discounted total. The structure stays the same: collect input, convert types, calculate, then print a clearly formatted answer.</p><p><strong>Source for deeper reading:</strong> <a href='https://docs.python.org/3/tutorial/inputoutput.html'>Python Tutorial: Input and Output</a>.</p>"
+        },
+        {
+          "type": "page",
+          "strategy": "adaptive_explanation",
+          "difficulty": "support",
+          "estimatedminutes": 10,
+          "idnumber": "py-basics-adaptive-explanation",
+          "name": "Python Basics: Adaptive Explanation for Common Errors",
+          "intro": "<p>Targeted remediation for type conversion and input mistakes.</p>",
+          "sourceurl": "https://docs.python.org/3/library/functions.html",
+          "content": "<h2>When the program 'looks right' but still fails</h2><p>Students often understand the general idea of input and output but still produce wrong answers because they do not separate text data from numeric data. The key rule is simple: <code>input()</code> always returns text. If the program must calculate, the data should be converted first.</p><h3>Error pattern 1: accidental concatenation</h3><pre><code>x = input('First number: ')\ny = input('Second number: ')\nprint(x + y)\n</code></pre><p>If the student enters 2 and 3, the output becomes 23, not 5. Python is doing exactly what it was told: join two strings. The correction is to convert both values before addition.</p><pre><code>x = int(input('First number: '))\ny = int(input('Second number: '))\nprint(x + y)\n</code></pre><h3>Error pattern 2: conversion at the wrong stage</h3><p>Some learners try to calculate first and convert later. That preserves the wrong behavior. Conversion has to happen as soon as the input is read, or before the first arithmetic operation.</p><h3>Error pattern 3: confusing labels and values</h3><p>In formatted output, labels are just text. Values must stay numeric until the computation is finished. After that, a formatted string can safely mix labels and results.</p><h3>Recovery checklist</h3><ol><li>Underline which values are text and which are numbers.</li><li>Mark the exact line where a number is needed.</li><li>Insert <code>int()</code> or <code>float()</code> before the arithmetic begins.</li><li>Run one concrete test case and compare the expected result with the console output.</li></ol><p>This explanation is meant for learners who need a slower, error-focused route before moving back to the main material.</p><p><strong>Source for deeper reading:</strong> <a href='https://docs.python.org/3/library/functions.html'>Python built-in functions</a>.</p>"
+        },
+        {
+          "type": "page",
+          "strategy": "challenge_extension",
+          "difficulty": "advanced",
+          "estimatedminutes": 14,
+          "idnumber": "py-basics-challenge-extension",
+          "name": "Python Basics: Challenge Extension",
+          "intro": "<p>Extension material for learners ready to move beyond the first examples.</p>",
+          "sourceurl": "https://docs.python.org/3/tutorial/introduction.html",
+          "content": "<h2>Extension task: build a reusable profile card</h2><p>Advanced learners benefit when basic ideas are reused in a slightly richer context. In this task, create a short script that asks for a learner's name, specialty, year of study and average score, then prints a formatted study profile card.</p><pre><code>name = input('Name: ')\nspecialty = input('Specialty: ')\nyear = int(input('Year: '))\naverage = float(input('Average score: '))\n\nprint('--- Student Profile ---')\nprint(f'Name: {name}')\nprint(f'Specialty: {specialty}')\nprint(f'Year: {year}')\nprint(f'Average score: {average:.2f}')\n</code></pre><h3>Why this is harder than the first example</h3><p>The script still uses the same primitives, but it requires better data modelling: each variable has a clear semantic role, the output is grouped into a readable block and the learner needs to decide which values should be converted and how they should be displayed.</p><h3>Optional extension</h3><p>Add a boolean field that indicates whether the student qualifies for a scholarship and print a sentence based on that value. This leads naturally into conditional statements, which are covered in the next section.</p><p><strong>Source for deeper reading:</strong> <a href='https://docs.python.org/3/tutorial/introduction.html'>Python Tutorial: An Informal Introduction to Python</a>.</p>"
+        },
+        {
+          "type": "quiz",
+          "strategy": "mastery_check",
+          "difficulty": "core",
+          "estimatedminutes": 8,
+          "idnumber": "py-basics-mastery-check",
+          "name": "Python Basics: Mastery Check",
+          "intro": "<p>Short quiz that checks whether the learner can distinguish strings, numbers and basic input conversion.</p>",
+          "sourceurl": "https://docs.python.org/3/tutorial/introduction.html",
+          "questions": [
+            {
+              "qtype": "truefalse",
+              "idnumber": "py-basics-q1",
+              "name": "Python Basics Q1",
+              "questiontext": "<p><code>input()</code> returns a string unless the result is explicitly converted.</p>",
+              "generalfeedback": "<p>In Python, <code>input()</code> always returns text. Conversion is needed before arithmetic.</p>",
+              "defaultmark": 1,
+              "correctanswer": true,
+              "feedbacktrue": "<p>Correct. Conversion must be explicit.</p>",
+              "feedbackfalse": "<p>Incorrect. <code>input()</code> does not automatically return an integer or float.</p>"
+            },
+            {
+              "qtype": "shortanswer",
+              "idnumber": "py-basics-q2",
+              "name": "Python Basics Q2",
+              "questiontext": "<p>Which built-in function converts the text <code>'7'</code> into the integer value <code>7</code>?</p>",
+              "generalfeedback": "<p>The expected function is <code>int()</code>.</p>",
+              "defaultmark": 1,
+              "answers": ["int", "int()", "*"],
+              "fractions": ["1.0", "1.0", "0.0"],
+              "feedback": [
+                {"text": "<p>Correct.</p>", "format": 1},
+                {"text": "<p>Correct.</p>", "format": 1},
+                {"text": "<p>Incorrect. The standard integer conversion function is <code>int()</code>.</p>", "format": 1}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Section 2. Conditions and Loops",
+      "topiccode": "conditions-loops",
+      "summary": "<p>This section covers decision making with <code>if</code>, repeated execution with <code>for</code> and <code>while</code>, and the relationship between problem statements and program control flow.</p>",
+      "activities": [
+        {
+          "type": "page",
+          "strategy": "theory_reinforcement",
+          "difficulty": "core",
+          "estimatedminutes": 20,
+          "idnumber": "conditions-loops-core-theory",
+          "name": "Conditions and Loops: Core Theory",
+          "intro": "<p>Core theory for branch logic and repeated execution.</p>",
+          "sourceurl": "https://docs.python.org/3/tutorial/controlflow.html",
+          "content": "<h2>Control flow makes programs react and repeat</h2><p>A useful program does more than execute statements in a fixed order. It reacts to conditions and repeats actions while a pattern continues. Python supports this through conditional statements and loops.</p><h3>Conditional execution with if</h3><p>An <code>if</code> statement evaluates a condition. If the condition is true, the indented block runs. An optional <code>else</code> block handles the alternative path.</p><pre><code>score = int(input('Score: '))\nif score >= 60:\n    print('Passed')\nelse:\n    print('Needs more practice')\n</code></pre><p>Conditions are often built with comparison operators such as <code>&gt;</code>, <code>&lt;</code>, <code>==</code>, <code>!=</code>, <code>&gt;=</code> and <code>&lt;=</code>.</p><h3>Repetition with for</h3><p>A <code>for</code> loop is ideal when the number of iterations is known or when iterating through a sequence. The built-in <code>range()</code> function generates numeric progressions.</p><pre><code>for number in range(1, 6):\n    print(number)\n</code></pre><h3>Repetition with while</h3><p>A <code>while</code> loop is better when repetition depends on a changing condition rather than a fixed count.</p><pre><code>attempts = 0\nwhile attempts < 3:\n    print('Try again')\n    attempts += 1\n</code></pre><h3>Reasoning before coding</h3><p>Before choosing a structure, ask two questions: Does the program need a decision? Does the program need repetition? If repetition is needed, is the count known in advance? These questions help select the right construct and reduce trial-and-error coding.</p><p><strong>Source for deeper reading:</strong> <a href='https://docs.python.org/3/tutorial/controlflow.html'>Python Tutorial: More Control Flow Tools</a>.</p>"
+        },
+        {
+          "type": "page",
+          "strategy": "guided_practice",
+          "difficulty": "core",
+          "estimatedminutes": 14,
+          "idnumber": "conditions-loops-guided-practice",
+          "name": "Conditions and Loops: Guided Practice",
+          "intro": "<p>Practice prompts that turn a problem statement into control-flow decisions.</p>",
+          "sourceurl": "https://docs.python.org/3/tutorial/controlflow.html",
+          "content": "<h2>Guided practice: decide first, code second</h2><p>For each micro-task below, identify the control structure before you write code.</p><h3>Task 1: Even or odd</h3><p>Input one integer and print whether it is even or odd. This requires a decision, so begin with an <code>if</code> statement. The key condition is whether the remainder after division by 2 equals zero.</p><pre><code>number = int(input('Number: '))\nif number % 2 == 0:\n    print('Even')\nelse:\n    print('Odd')\n</code></pre><h3>Task 2: Print numbers from 1 to n</h3><p>This requires repetition with a known count, so use <code>for</code> and <code>range()</code>.</p><pre><code>n = int(input('n: '))\nfor value in range(1, n + 1):\n    print(value)\n</code></pre><h3>Task 3: Password retries</h3><p>A user gets up to three attempts. This is repetition controlled by a condition and a counter. A <code>while</code> loop is a natural fit.</p><h3>Reflection prompts</h3><ul><li>Which variable changes on every repetition?</li><li>Which condition stops the loop?</li><li>Which branch handles the success case and which handles the failure case?</li></ul><p>Guided practice is intended for learners who understand the syntax but need help turning task descriptions into code structure.</p>"
+        },
+        {
+          "type": "page",
+          "strategy": "adaptive_explanation",
+          "difficulty": "support",
+          "estimatedminutes": 11,
+          "idnumber": "conditions-loops-remediation",
+          "name": "Conditions and Loops: Remediation Notes",
+          "intro": "<p>Common fixes for indentation, loop counters and branch logic.</p>",
+          "sourceurl": "https://docs.python.org/3/tutorial/controlflow.html",
+          "content": "<h2>Why control-flow errors happen</h2><p>Most mistakes in this topic are structural rather than conceptual. Learners often know the idea, but the block boundaries, stopping condition or counter update are wrong.</p><h3>Indentation errors</h3><p>In Python, the block after <code>if</code>, <code>for</code> or <code>while</code> must be indented consistently. If one line aligns differently, Python may raise an error or run a different block than intended.</p><h3>Infinite loops</h3><p>If the loop condition never becomes false, the loop never stops. For example, a <code>while</code> loop that checks <code>attempts &lt; 3</code> must eventually increase <code>attempts</code>.</p><h3>Wrong comparison operator</h3><p>Learners sometimes use <code>=</code> instead of <code>==</code>. In Python, <code>=</code> assigns a value, while <code>==</code> compares two values.</p><h3>Repair method</h3><ol><li>Read the condition out loud in plain language.</li><li>Write down the initial values of the changing variables.</li><li>Trace one full pass of the loop manually.</li><li>Check whether the loop gets closer to termination.</li></ol><p>These notes help recover when a learner is stuck on structural issues and needs a deliberate debugging routine.</p>"
+        },
+        {
+          "type": "page",
+          "strategy": "challenge_extension",
+          "difficulty": "advanced",
+          "estimatedminutes": 16,
+          "idnumber": "conditions-loops-extension",
+          "name": "Conditions and Loops: Challenge Extension",
+          "intro": "<p>Extension task that combines decisions and repetition in one scenario.</p>",
+          "sourceurl": "https://docs.python.org/3/tutorial/controlflow.html",
+          "content": "<h2>Challenge task: study session tracker</h2><p>Create a script that asks how many study sessions a learner completed this week, then loops through each session, asking how many minutes it lasted. The program should calculate the total time and print whether the learner met a weekly goal of 300 minutes.</p><h3>Design hints</h3><ul><li>Use <code>for</code> if the number of sessions is known in advance.</li><li>Store the running total in a variable such as <code>total_minutes</code>.</li><li>Use an <code>if</code> statement after the loop to compare the total against the goal.</li></ul><p>This task strengthens the connection between repetition and later decision making, which is a common pattern in real programs.</p>"
+        },
+        {
+          "type": "quiz",
+          "strategy": "mastery_check",
+          "difficulty": "core",
+          "estimatedminutes": 8,
+          "idnumber": "conditions-loops-mastery-check",
+          "name": "Conditions and Loops: Mastery Check",
+          "intro": "<p>Short quiz for checking control-flow understanding after the lesson.</p>",
+          "sourceurl": "https://docs.python.org/3/tutorial/controlflow.html",
+          "questions": [
+            {
+              "qtype": "truefalse",
+              "idnumber": "conditions-loops-q1",
+              "name": "Conditions and Loops Q1",
+              "questiontext": "<p><code>for number in range(1, 6)</code> prints the values 1 through 5.</p>",
+              "generalfeedback": "<p><code>range(1, 6)</code> starts at 1 and stops before 6.</p>",
+              "defaultmark": 1,
+              "correctanswer": true,
+              "feedbacktrue": "<p>Correct.</p>",
+              "feedbackfalse": "<p>Incorrect. The upper boundary in <code>range</code> is excluded.</p>"
+            },
+            {
+              "qtype": "shortanswer",
+              "idnumber": "conditions-loops-q2",
+              "name": "Conditions and Loops Q2",
+              "questiontext": "<p>Which Python keyword starts a conditional branch?</p>",
+              "generalfeedback": "<p>The standard branching keyword is <code>if</code>.</p>",
+              "defaultmark": 1,
+              "answers": ["if", "if:", "*"],
+              "fractions": ["1.0", "1.0", "0.0"],
+              "feedback": [
+                {"text": "<p>Correct.</p>", "format": 1},
+                {"text": "<p>Correct.</p>", "format": 1},
+                {"text": "<p>Incorrect. Conditional execution begins with <code>if</code>.</p>", "format": 1}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Section 3. Functions and Collections",
+      "topiccode": "functions-collections",
+      "summary": "<p>This section introduces function design, parameters, return values, lists and dictionaries. Students should learn how to decompose a task and how to store related values in structured containers.</p>",
+      "activities": [
+        {
+          "type": "page",
+          "strategy": "theory_reinforcement",
+          "difficulty": "core",
+          "estimatedminutes": 22,
+          "idnumber": "functions-collections-core-theory",
+          "name": "Functions and Collections: Core Theory",
+          "intro": "<p>Core theory for reusable logic and structured storage.</p>",
+          "sourceurl": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions",
+          "content": "<h2>Functions reduce repetition in code design</h2><p>A function groups statements under a meaningful name. This allows a learner to write a piece of logic once and call it many times. A function can receive input through parameters and return a result with <code>return</code>.</p><pre><code>def square(number):\n    return number * number\n\nprint(square(5))\n</code></pre><p>Good function names describe action or intent, such as <code>calculate_total</code>, <code>format_profile</code> or <code>is_even</code>.</p><h3>Lists</h3><p>A list stores an ordered collection of values. Lists are useful when many items share the same role, such as quiz scores, names or durations.</p><pre><code>scores = [78, 84, 91]\nprint(scores[0])\nscores.append(95)\n</code></pre><h3>Dictionaries</h3><p>A dictionary stores key-value pairs. Dictionaries are helpful when a value should be looked up by a label, for example a student's name, an assignment code or a topic identifier.</p><pre><code>student = {'name': 'Arsenii', 'group': 'IPZm-21'}\nprint(student['group'])\n</code></pre><h3>When to choose which structure</h3><ul><li>Use a function when a sequence of operations should be reused.</li><li>Use a list when order matters and items are accessed by position.</li><li>Use a dictionary when values are accessed by labels.</li></ul><p><strong>Source for deeper reading:</strong> <a href='https://docs.python.org/3/tutorial/controlflow.html#defining-functions'>Python Tutorial: Defining Functions</a>.</p>"
+        },
+        {
+          "type": "page",
+          "strategy": "worked_example",
+          "difficulty": "core",
+          "estimatedminutes": 15,
+          "idnumber": "functions-collections-worked-example",
+          "name": "Functions and Collections: Worked Example",
+          "intro": "<p>Worked example connecting reusable functions with a list of marks.</p>",
+          "sourceurl": "https://docs.python.org/3/tutorial/datastructures.html",
+          "content": "<h2>Worked example: average mark calculator</h2><p>Suppose a learner has several marks and wants a reusable function that computes the average. The natural decomposition is: keep the marks in a list, then pass the list to a function.</p><pre><code>def average(values):\n    return sum(values) / len(values)\n\nmarks = [88, 91, 79, 95]\nprint(average(marks))\n</code></pre><h3>Why this structure matters</h3><ol><li>The list keeps related values together.</li><li>The function separates calculation from data entry.</li><li>The same function can be reused for any other list of numeric values.</li></ol><h3>Robustness question</h3><p>What happens if the list is empty? Advanced learners should notice that <code>len(values)</code> would be zero, which makes division invalid. This is a good opportunity to discuss preconditions and defensive checks.</p><p><strong>Source for deeper reading:</strong> <a href='https://docs.python.org/3/tutorial/datastructures.html'>Python Tutorial: Data Structures</a>.</p>"
+        },
+        {
+          "type": "page",
+          "strategy": "guided_practice",
+          "difficulty": "core",
+          "estimatedminutes": 13,
+          "idnumber": "functions-collections-guided-practice",
+          "name": "Functions and Collections: Guided Practice",
+          "intro": "<p>Practice prompts for decomposition and container choice.</p>",
+          "sourceurl": "https://docs.python.org/3/tutorial/datastructures.html",
+          "content": "<h2>Guided practice: choose the right abstraction</h2><p>Read each task and decide whether it mainly needs a function, a list, a dictionary or a combination.</p><h3>Task 1</h3><p>You need to reuse the same grade-calculation logic for several students. The key abstraction is a function.</p><h3>Task 2</h3><p>You need to store the scores of one learner in order and compute the maximum. The key abstraction is a list.</p><h3>Task 3</h3><p>You need to map course codes to course titles. The key abstraction is a dictionary.</p><h3>Combined task</h3><p>Store quiz scores in a list and write a function that returns the highest score. Then extend the task by creating a dictionary that stores several learners and their score lists.</p><p>This guided route is intended to strengthen modelling choices before the learner writes a longer program.</p>"
+        },
+        {
+          "type": "page",
+          "strategy": "challenge_extension",
+          "difficulty": "advanced",
+          "estimatedminutes": 17,
+          "idnumber": "functions-collections-extension",
+          "name": "Functions and Collections: Challenge Extension",
+          "intro": "<p>Extension material for learners ready to compose several abstractions.</p>",
+          "sourceurl": "https://docs.python.org/3/tutorial/datastructures.html",
+          "content": "<h2>Challenge task: mini gradebook model</h2><p>Create a dictionary where each key is a student name and each value is a list of quiz scores. Then write a function that returns the average score for any named student.</p><pre><code>gradebook = {\n    'Arsenii': [90, 85, 94],\n    'Olena': [78, 81, 88]\n}\n\ndef average_for(student_name, book):\n    values = book[student_name]\n    return sum(values) / len(values)\n</code></pre><p>This extension moves the learner closer to realistic educational data handling: labelled entities, grouped values and reusable processing logic. It also prepares the mind for future modules involving files, classes or analytics.</p>"
+        },
+        {
+          "type": "quiz",
+          "strategy": "mastery_check",
+          "difficulty": "core",
+          "estimatedminutes": 8,
+          "idnumber": "functions-collections-mastery-check",
+          "name": "Functions and Collections: Mastery Check",
+          "intro": "<p>Short quiz for checking decomposition, lists and function return values.</p>",
+          "sourceurl": "https://docs.python.org/3/tutorial/datastructures.html",
+          "questions": [
+            {
+              "qtype": "truefalse",
+              "idnumber": "functions-collections-q1",
+              "name": "Functions and Collections Q1",
+              "questiontext": "<p>A list stores ordered values that can be accessed by position.</p>",
+              "generalfeedback": "<p>Lists are ordered sequences, which makes positional access possible.</p>",
+              "defaultmark": 1,
+              "correctanswer": true,
+              "feedbacktrue": "<p>Correct.</p>",
+              "feedbackfalse": "<p>Incorrect. Positional access is one of the defining properties of a list.</p>"
+            },
+            {
+              "qtype": "shortanswer",
+              "idnumber": "functions-collections-q2",
+              "name": "Functions and Collections Q2",
+              "questiontext": "<p>Which Python keyword sends a value back from a function?</p>",
+              "generalfeedback": "<p>The correct keyword is <code>return</code>.</p>",
+              "defaultmark": 1,
+              "answers": ["return", "*"],
+              "fractions": ["1.0", "0.0"],
+              "feedback": [
+                {"text": "<p>Correct.</p>", "format": 1},
+                {"text": "<p>Incorrect. The keyword is <code>return</code>.</p>", "format": 1}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

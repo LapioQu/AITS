@@ -1,0 +1,13 @@
+requirement_id,component,test_case_id,artifact,status
+FR-01,"Student Profile Service",TC-01,exports/student_profiles.csv,Passed
+FR-02,"Content Management Service",TC-02,exports/content_catalog.csv,Passed
+FR-03,"Interaction Tracking Service",TC-03,"exports/interaction_log.csv + exports/oatutor_interaction_feed.csv",Passed
+FR-04,"Student State Service",TC-04,exports/state_log.csv,Passed
+FR-05,"Strategy Selection Service",TC-05,exports/strategy_choices.csv,Passed
+FR-06,"Learning Path Service",TC-06,exports/trajectory_log.csv,Passed
+FR-07,"Reward Service",TC-07,exports/reward_log.csv,Passed
+FR-08,"Policy Update Service",TC-08,"exports/policy_updates.csv + exports/q_table.json",Passed
+FR-09,"Explainability Service",TC-09,"exports/explanations.csv + exports/explainability_audit.csv",Passed
+FR-10,"Behavior Analytics Service",TC-10,exports/behavior_patterns.csv,Passed
+FR-11,"Dashboard Service",TC-11,exports/teacher_dashboard_checklist.csv,Passed
+FR-12,"Experiment Service",TC-12,"exports/baseline_comparison.csv + exports/charts/*",Passed

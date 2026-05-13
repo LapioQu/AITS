@@ -1,0 +1,4 @@
+policy_type,strategy_code,count,share
+q_learning,adaptive_explanation,20,0.11111
+q_learning,worked_example,40,0.22222
+q_learning,challenge_extension,120,0.66667

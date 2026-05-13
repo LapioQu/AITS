@@ -1,0 +1,3 @@
+scope,student_id,policy_mode,lock_bucket
+global,,teacher_guided,
+student_lock,iryna.shevchenko,teacher_guided,advance

@@ -1,0 +1,20 @@
+skill_id,dataset_name,skill_code,skill_name,parent_skill_code
+oulad-skill-ecdac0043581dc4defd0b4094dcbd3b3,OULAD,aaa-tma,"TMA in AAA",aaa
+oulad-skill-365afff88d30e7a3b8d5ccc23cf2b2a9,OULAD,aaa-exam,"Exam in AAA",aaa
+oulad-skill-7b00caa2bb997d23eb07f3e4d5191344,OULAD,bbb-cma,"CMA in BBB",bbb
+oulad-skill-04da0866406c6082fcab363f1f995f4f,OULAD,bbb-tma,"TMA in BBB",bbb
+oulad-skill-ba5c39036e148cec2b10f795bf40d1b1,OULAD,bbb-exam,"Exam in BBB",bbb
+oulad-skill-c477af4c781909483a3de7e1042cafe8,OULAD,ccc-cma,"CMA in CCC",ccc
+oulad-skill-9df741ad4065a1f610a437f0b7cc296f,OULAD,ccc-tma,"TMA in CCC",ccc
+oulad-skill-ca0a22f615b7aea119eb6e9e94bb2531,OULAD,ccc-exam,"Exam in CCC",ccc
+oulad-skill-19cddc9a5f7e280e84d5cdebdf178bbd,OULAD,ddd-cma,"CMA in DDD",ddd
+oulad-skill-131f1fac2d4931f538953c1242c56e77,OULAD,ddd-tma,"TMA in DDD",ddd
+oulad-skill-97399b53931c8d2fb7740ef7bf11dd1f,OULAD,ddd-exam,"Exam in DDD",ddd
+oulad-skill-571f7db55dcc9f8333da319af447103a,OULAD,eee-tma,"TMA in EEE",eee
+oulad-skill-08e6fff8f13297a9edc963599bb34dad,OULAD,eee-exam,"Exam in EEE",eee
+oulad-skill-171308a8a70662a81531d79fcd090258,OULAD,fff-cma,"CMA in FFF",fff
+oulad-skill-39d037fb4015cc0bc42bcfab261bb6d0,OULAD,fff-tma,"TMA in FFF",fff
+oulad-skill-fa748985dad34e848ccd8e951e0d0e18,OULAD,fff-exam,"Exam in FFF",fff
+oulad-skill-bd2470e7276f45392af7a1637477e6ca,OULAD,ggg-cma,"CMA in GGG",ggg
+oulad-skill-3f43ad4c4efb384afe79f7c8ee9f49e4,OULAD,ggg-tma,"TMA in GGG",ggg
+oulad-skill-ae0dcd9406c13489ecb100f45da7227a,OULAD,ggg-exam,"Exam in GGG",ggg

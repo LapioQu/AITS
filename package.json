@@ -1,0 +1,20 @@
+{
+  "name": "aits-product-core",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Adaptive ITS diploma product core",
+  "scripts": {
+    "data:import": "powershell -ExecutionPolicy Bypass -File scripts/dev/import-dataset.ps1",
+    "data:profile": "powershell -ExecutionPolicy Bypass -File scripts/dev/import-dataset.ps1",
+    "experiment": "powershell -ExecutionPolicy Bypass -File scripts/dev/run-experiment.ps1",
+    "experiment:report": "powershell -ExecutionPolicy Bypass -File scripts/dev/report-experiment.ps1",
+    "typecheck": "powershell -ExecutionPolicy Bypass -File scripts/dev/test-unit.ps1",
+    "test:unit": "powershell -ExecutionPolicy Bypass -File scripts/dev/test-unit.ps1",
+    "test:system": "powershell -ExecutionPolicy Bypass -File scripts/dev/test-system.ps1",
+    "test:experiment": "powershell -ExecutionPolicy Bypass -File scripts/dev/test-experiment.ps1",
+    "build": "powershell -ExecutionPolicy Bypass -File scripts/dev/report-experiment.ps1",
+    "test:all": "npm run typecheck && npm run test:unit && npm run test:system && npm run test:experiment && npm run build",
+    "diploma:artifacts": "npm run data:profile && npm run experiment && npm run experiment:report && npm run test:all"
+  }
+}
+

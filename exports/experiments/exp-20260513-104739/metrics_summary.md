@@ -1,0 +1,6 @@
+# Metrics Summary
+
+- fixed: cumulative=92.782, avg=0.51546, gain=0.34, error_reduction=0.23261
+- q_learning: cumulative=112.2824, avg=0.62379, gain=0.47, error_reduction=0.36424
+- random: cumulative=94.8014, avg=0.52667, gain=0.34867, error_reduction=0.23924
+- rule_based: cumulative=108.0818, avg=0.60045, gain=0.44, error_reduction=0.33921

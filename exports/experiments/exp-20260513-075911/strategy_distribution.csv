@@ -1,0 +1,4 @@
+strategy,count,policy_type
+adaptive_explanation,20,q_learning
+worked_example,40,q_learning
+challenge_extension,120,q_learning

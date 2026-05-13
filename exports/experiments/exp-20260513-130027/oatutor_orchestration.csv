@@ -1,0 +1,5 @@
+student_id,student_name,group,path_bucket,controller,assignment_mode,student_lock,course_name,lesson_name,launches,completed_sessions,route_events,active_session,feedback_accuracy,help_dependency,interaction_ratio
+arsenii.chebakov,"Чебаков Арсеній Сергійович",IPZm-21,practice,q_learning,rl,,"OpenStax: Intermediate Algebra","Lesson 1.2 Integers",3,1,1,"Lesson 1.2",,3,0.125
+maksym.danylchuk,"Maksym Danylchuk",IPZm-21,support,q_learning,rl,,"OpenStax: Elementary Algebra","Lesson 1.1 Introduction to Whole Numbers",1,1,0,None,,0,0
+iryna.shevchenko,"Iryna Shevchenko",IPZm-21,advance,teacher_lock,teacher_lock,advance,"OpenStax: College Algebra","Lesson 1.1 Real Numbers",0,0,0,None,,0,0
+test.student,"Test Student",IPZm-21,support,q_learning,rl,,"OpenStax: Elementary Algebra","Lesson 1.1 Introduction to Whole Numbers",0,0,0,None,,0,0

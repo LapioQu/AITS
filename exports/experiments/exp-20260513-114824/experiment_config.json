@@ -1,0 +1,18 @@
+{
+    "experiment_name": "rl_vs_baselines_dataset_calibrated",
+    "dataset_source": "OULAD",
+    "student_profiles": [
+        "beginner",
+        "intermediate",
+        "advanced"
+    ],
+    "students_per_profile": 10,
+    "policies": [
+        "q_learning",
+        "random",
+        "rule_based",
+        "fixed"
+    ],
+    "episodes": 10,
+    "run_at": "2026-05-13T11:48:24+03:00"
+}

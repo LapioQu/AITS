@@ -1,0 +1,6 @@
+{
+  "dataset_name": "OULAD",
+  "processed_dir": "data/datasets/processed",
+  "required_files": ["students.csv", "interactions.csv", "items.csv", "skills.csv"]
+}
+

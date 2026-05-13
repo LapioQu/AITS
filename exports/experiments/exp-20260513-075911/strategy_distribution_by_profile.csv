@@ -1,0 +1,7 @@
+profile,strategy,count,policy_type
+beginner,adaptive_explanation,20,q_learning
+beginner,worked_example,20,q_learning
+beginner,challenge_extension,20,q_learning
+intermediate,worked_example,20,q_learning
+intermediate,challenge_extension,40,q_learning
+advanced,challenge_extension,60,q_learning

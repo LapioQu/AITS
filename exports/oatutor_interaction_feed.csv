@@ -1,0 +1,5 @@
+timestamp,student_id,type,hash,title,heading,label,value,session_id,lesson_id,controller
+2026-05-13T12:54:47+03:00,arsenii.chebakov,hint_click,#/lessons/sample,OATutor,"Lesson 1.2","Show hint",,35133e815267884a,1dmull1r-t834-5gjKIDF3rb,
+2026-05-13T12:59:51+03:00,arsenii.chebakov,hint_click,#/system-smoke,"Smoke Check","Protocol interaction smoke check","System smoke event",hint,413fed6a2fcf4c5f,2kpQaHnj-Yq0Y-hN6Ph6bZrk,q_learning
+2026-05-13T13:00:26+03:00,arsenii.chebakov,hint_click,#/system-smoke,"Smoke Check","Protocol interaction smoke check","System smoke event",hint,1b6f8180ac701b02,2kpQaHnj-Yq0Y-hN6Ph6bZrk,q_learning
+2026-05-13T13:01:53+03:00,arsenii.chebakov,hint_click,#/system-smoke,"Smoke Check","Protocol interaction smoke check","System smoke event",hint,1b6f8180ac701b02,2kpQaHnj-Yq0Y-hN6Ph6bZrk,q_learning

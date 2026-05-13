@@ -1,0 +1,5 @@
+{
+  "dataset_name": "EdNet",
+  "raw_dir": "data/datasets/raw/ednet",
+  "status": "schema prepared for future import"
+}

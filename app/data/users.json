@@ -1,0 +1,50 @@
+[
+  {
+    "username": "teacher.pyf",
+    "password": "Teacher!123456a",
+    "role": "teacher",
+    "displayName": "Olena Marchuk",
+    "group": "IPZm-21",
+    "email": "teacher.pyf@example.local"
+  },
+  {
+    "username": "research.pyf",
+    "password": "Research!123456a",
+    "role": "researcher",
+    "displayName": "Research Operator",
+    "group": "AITS-Lab",
+    "email": "research.pyf@example.local"
+  },
+    {
+        "username": "arsenii.chebakov",
+        "password": "Student!123456a",
+        "role": "student",
+        "displayName": "Чебаков Арсеній Сергійович",
+        "group": "IPZm-21",
+        "email": "arsenii.chebakov@example.local"
+    },
+    {
+        "username": "maksym.danylchuk",
+        "password": "Student!123456a",
+        "role": "student",
+        "displayName": "Maksym Danylchuk",
+        "group": "IPZm-21",
+        "email": "maksym.danylchuk@example.local"
+    },
+    {
+        "username": "iryna.shevchenko",
+        "password": "Student!123456a",
+        "role": "student",
+        "displayName": "Iryna Shevchenko",
+        "group": "IPZm-21",
+        "email": "iryna.shevchenko@example.local"
+    },
+    {
+        "username": "test.student",
+        "password": "Student!123456a",
+        "role": "student",
+        "displayName": "Test Student",
+        "group": "IPZm-21",
+        "email": "test.student@example.local"
+    }
+]

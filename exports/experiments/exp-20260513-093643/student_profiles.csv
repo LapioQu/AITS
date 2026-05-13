@@ -1,0 +1,5 @@
+user_id,name,email,group,profile_level,knowledge,progress,performance,lesson_performance,inline_performance,engagement,risk,next_recommendation
+arsenii.chebakov,"Чебаков Арсеній Сергійович",arsenii.chebakov@example.local,IPZm-21,intermediate,0.675,0.125,1,1,0,0.71875,low,"Python Basics: Challenge Extension"
+maksym.danylchuk,"Maksym Danylchuk",maksym.danylchuk@example.local,IPZm-21,beginner,0,0,0,0,0,0,high,"Python Basics: Adaptive Explanation for Common Errors"
+iryna.shevchenko,"Iryna Shevchenko",iryna.shevchenko@example.local,IPZm-21,beginner,0,0,0,0,0,0,high,"Python Basics: Adaptive Explanation for Common Errors"
+test.student,"Test Student",test.student@example.local,IPZm-21,beginner,0,0,0,0,0,0,high,"Python Basics: Adaptive Explanation for Common Errors"

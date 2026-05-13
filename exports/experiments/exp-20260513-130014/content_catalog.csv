@@ -1,0 +1,17 @@
+topic_code,topic_name,activity_id,variant_name,activity_type,strategy_code,difficulty_level,estimated_minutes,source_url
+python-basics,"Section 1. Python Basics",py-basics-core-theory,"Python Basics: Core Theory",page,theory_reinforcement,core,18,https://docs.python.org/3/tutorial/introduction.html
+python-basics,"Section 1. Python Basics",py-basics-worked-example,"Python Basics: Worked Example",page,worked_example,core,12,https://docs.python.org/3/tutorial/inputoutput.html
+python-basics,"Section 1. Python Basics",py-basics-adaptive-explanation,"Python Basics: Adaptive Explanation for Common Errors",page,adaptive_explanation,support,10,https://docs.python.org/3/library/functions.html
+python-basics,"Section 1. Python Basics",py-basics-challenge-extension,"Python Basics: Challenge Extension",page,challenge_extension,advanced,14,https://docs.python.org/3/tutorial/introduction.html
+python-basics,"Section 1. Python Basics",py-basics-mastery-check,"Python Basics: Mastery Check",quiz,mastery_check,core,8,https://docs.python.org/3/tutorial/introduction.html
+python-basics,"Section 1. Python Basics",custom-custom-practice-card-b1ecf9,"Custom Practice Card",page,guided_practice,core,9,https://docs.python.org/3/tutorial/introduction.html
+conditions-loops,"Section 2. Conditions and Loops",conditions-loops-core-theory,"Conditions and Loops: Core Theory",page,theory_reinforcement,core,20,https://docs.python.org/3/tutorial/controlflow.html
+conditions-loops,"Section 2. Conditions and Loops",conditions-loops-guided-practice,"Conditions and Loops: Guided Practice",page,guided_practice,core,14,https://docs.python.org/3/tutorial/controlflow.html
+conditions-loops,"Section 2. Conditions and Loops",conditions-loops-remediation,"Conditions and Loops: Remediation Notes",page,adaptive_explanation,support,11,https://docs.python.org/3/tutorial/controlflow.html
+conditions-loops,"Section 2. Conditions and Loops",conditions-loops-extension,"Conditions and Loops: Challenge Extension",page,challenge_extension,advanced,16,https://docs.python.org/3/tutorial/controlflow.html
+conditions-loops,"Section 2. Conditions and Loops",conditions-loops-mastery-check,"Conditions and Loops: Mastery Check",quiz,mastery_check,core,8,https://docs.python.org/3/tutorial/controlflow.html
+functions-collections,"Section 3. Functions and Collections",functions-collections-core-theory,"Functions and Collections: Core Theory",page,theory_reinforcement,core,22,https://docs.python.org/3/tutorial/controlflow.html#defining-functions
+functions-collections,"Section 3. Functions and Collections",functions-collections-worked-example,"Functions and Collections: Worked Example",page,worked_example,core,15,https://docs.python.org/3/tutorial/datastructures.html
+functions-collections,"Section 3. Functions and Collections",functions-collections-guided-practice,"Functions and Collections: Guided Practice",page,guided_practice,core,13,https://docs.python.org/3/tutorial/datastructures.html
+functions-collections,"Section 3. Functions and Collections",functions-collections-extension,"Functions and Collections: Challenge Extension",page,challenge_extension,advanced,17,https://docs.python.org/3/tutorial/datastructures.html
+functions-collections,"Section 3. Functions and Collections",functions-collections-mastery-check,"Functions and Collections: Mastery Check",quiz,mastery_check,core,8,https://docs.python.org/3/tutorial/datastructures.html

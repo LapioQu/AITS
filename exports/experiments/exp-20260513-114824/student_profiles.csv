@@ -1,0 +1,5 @@
+user_id,name,email,group,profile_level,knowledge,progress,performance,engagement,risk,next_recommendation
+arsenii.chebakov,"Чебаков Арсеній Сергійович",arsenii.chebakov@example.local,IPZm-21,intermediate,0.53917,0.125,0.75,0.63333,low,"Section 2. Conditions and Loops · Application path"
+maksym.danylchuk,"Maksym Danylchuk",maksym.danylchuk@example.local,IPZm-21,beginner,0,0,0,0,high,"Section 1. Python Basics · Support path"
+iryna.shevchenko,"Iryna Shevchenko",iryna.shevchenko@example.local,IPZm-21,beginner,0,0,0,0,high,"Section 1. Python Basics · Support path"
+test.student,"Test Student",test.student@example.local,IPZm-21,beginner,0,0,0,0,high,"Section 1. Python Basics · Support path"

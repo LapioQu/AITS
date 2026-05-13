@@ -1,0 +1,15 @@
+{
+    "student_profiles": [
+        "beginner",
+        "intermediate",
+        "advanced"
+    ],
+    "students_per_profile": 10,
+    "policies": [
+        "q_learning",
+        "random",
+        "rule_based",
+        "fixed"
+    ],
+    "run_at": "2026-05-13T07:59:11+03:00"
+}

@@ -1,0 +1,4 @@
+policy_type,profile_level,average_error_rate,average_error_reduction
+q_learning,beginner,0.14546,0.53454
+q_learning,intermediate,0.04322,0.37678
+q_learning,advanced,0.00862,0.18138

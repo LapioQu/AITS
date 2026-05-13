@@ -1,0 +1,5 @@
+policy,cumulative_reward,average_reward,learning_gain,error_reduction,policy_accuracy,convergence_speed
+fixed,92.782,0.51546,0.34,0.23261,0.6778,14.56417
+q_learning,112.2824,0.62379,0.47,0.36424,0.77877,13.05227
+random,95.83029,0.53239,0.35467,0.24678,0.68886,14.38249
+rule_based,108.0818,0.60045,0.44,0.33921,0.76498,13.26729
